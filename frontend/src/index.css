@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.nav-link{
+  margin-left: 40px;
+}
+
+footer a{
+    text-decoration: none;
+    color:#666;
+    display:block;
+    margin: bottom 0.5em;
+    font-size:15px;
+}
+
+footer a:hover{
+    color:#387ed1;
+}
+
+footer p{
+    color:#666;
+}
+
+footer h5{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#424242;
+}
+
+.footer-logo{
+    width:160px;
+}
+
+footer{
+    padding:50px 0;
+    background:#fafafa;
+}
+
+.footer-disclaimer{
+    color:#9b9b9b;
+    font-size:12px;
+    line-height:1.8;
+}
+
+.footer-disclaimer a{
+    text-decoration:none;
+    color:#387ed1;
+}
+
+.footer-bottom-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 30px;
+    padding-bottom: 20px;
+}
+
+.footer-bottom-links a{
+    text-decoration: none;
+    color: #666;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.footer-bottom-links a:hover{
+    color: #387ed1;
+}
+
+footer{
+    padding-bottom:40px;
+}

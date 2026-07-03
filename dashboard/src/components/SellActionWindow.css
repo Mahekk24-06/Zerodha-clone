@@ -1,0 +1,87 @@
+.sell-container {
+  width: 430px;
+  position: fixed;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 10px 30px rgba(0,0,0,.2);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.sell-header{
+  background:#e53935;
+  padding:16px 20px;
+}
+
+.sell-header h3{
+  color:white;
+  margin:0;
+  font-weight:500;
+}
+
+.regular-order{
+  padding:20px;
+}
+
+.inputs{
+  display:flex;
+  gap:15px;
+}
+
+.inputs fieldset{
+  flex:1;
+  border:1px solid #ddd;
+  border-radius:5px;
+}
+
+.inputs legend{
+  font-size:12px;
+  padding:0 5px;
+  color:#666;
+}
+
+.inputs input{
+  width:100%;
+  border:none;
+  outline:none;
+  padding:10px;
+  font-size:18px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:16px 20px;
+  background:#fafafa;
+  border-top:1px solid #eee;
+}
+
+.btn{
+  text-decoration:none;
+  padding:10px 22px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.btn-red{
+  background:#e53935;
+  color:white;
+}
+
+.btn-red:hover{
+  background:#c62828;
+}
+
+.btn-grey{
+  background:#ddd;
+  color:#444;
+}
+
+.btn-grey:hover{
+  background:#bbb;
+}
